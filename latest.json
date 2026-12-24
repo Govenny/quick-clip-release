@@ -5,10 +5,10 @@
   "releasePage": "https://github.com/Govenny/quick-clip-release/releases/tag/v2.2.0",
   "win11": {
     "url": "https://github.com/Govenny/quick-clip-release/releases/download/v2.2.0/quick-clip.exe",
-    "sha256": "c65ac4dd3d9167fe9d7e254ed007830ef92a0568608d388a61c6662d49e3edff"
+    "sha256": "2bfc6fee2a966328eb3dfcaf100cfee498922905137da5da8c1e32abb9f57d8e"
   },
   "win10": {
     "url": "https://github.com/Govenny/quick-clip-release/releases/download/v2.2.0/quick-clip-win10.exe",
-    "sha256": "f42506f901504e3e1e6889067e103aec3b23191df2138fc2e4a50ad606a66064"
+    "sha256": "91132ed1be72ba30c5ada553804046f0259e06cde1e9d9c2e23fed9d6088a854"
   }
 }
