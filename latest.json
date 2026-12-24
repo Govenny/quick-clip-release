@@ -1,14 +1,14 @@
 {
   "version": "2.2.0",
   "publishedAt": "2026-12-24",
-  "notes": "去除边框, 优化边缘美观度",
+  "notes": "Latest: 支持启动弹窗, 优化更新逻辑",
   "releasePage": "https://github.com/Govenny/quick-clip-release/releases/tag/v2.2.0",
   "win11": {
     "url": "https://github.com/Govenny/quick-clip-release/releases/download/v2.2.0/quick-clip.exe",
-    "sha256": "9f3996a5f7b6d7deca0aef362303b25ca161e1a3fd00c40122495ccd286ca3b4"
+    "sha256": "c65ac4dd3d9167fe9d7e254ed007830ef92a0568608d388a61c6662d49e3edff"
   },
   "win10": {
     "url": "https://github.com/Govenny/quick-clip-release/releases/download/v2.2.0/quick-clip-win10.exe",
-    "sha256": "d74670f7ea359d6baffba011b6f1300a83da18b07185d90ee4a3700590b434b3"
+    "sha256": "f42506f901504e3e1e6889067e103aec3b23191df2138fc2e4a50ad606a66064"
   }
 }
