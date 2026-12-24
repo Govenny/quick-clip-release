@@ -1,0 +1,14 @@
+{
+  "version": "2.1.0",
+  "publishedAt": "2026-12-24",
+  "notes": "新增应用内一键检查与自动更新",
+  "releasePage": "https://github.com/Govenny/quick-clip-release/releases/tag/v2.1.0",
+  "win11": {
+    "url": "https://github.com/Govenny/quick-clip-release/releases/download/v2.1.0/quick-clip.exe",
+    "sha256": "3de75f9ce3603cf95610746116359164695067364626ae65a54de264b4e17b80"
+  },
+  "win10": {
+    "url": "https://github.com/Govenny/quick-clip-release/releases/download/v2.1.0/quick-clip-win10.exe",
+    "sha256": "47cb696a952084aa7f96997af78d4263cd8a3fa31f6ee17406e99eb7654cdd85"
+  }
+}
